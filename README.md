@@ -1,7 +1,7 @@
 # ☕ Coffee Sales Analysis Dashboard
 
 ## 📊 Project Overview
-This project presents an interactive dashboard to analyze coffee sales data, including product performance, quantity sold, and revenue trends.
+This project presents an interactive dashboard designed to analyze coffee sales data by tracking key performance metrics such as total revenue, transaction volume, and quantity sold, while providing detailed insights into product performance, customer purchasing patterns, and sales trends across different categories, locations, and time periods.
 
 ## 🔧 Tools Used
 - Excel 
