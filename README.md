@@ -1,2 +1,22 @@
-# Coffee-Sales-Analysis
-Interactive dashboard analyzing coffee sales performance, product trends, and revenue insights.
+# ☕ Coffee Sales Analysis Dashboard
+
+## 📊 Project Overview
+This project presents an interactive dashboard to analyze coffee sales data, including product performance, quantity sold, and revenue trends.
+
+## 🔧 Tools Used
+- Excel 
+
+## 📌 Key Features
+- Total quantity, transactions, and revenue tracking
+- Product category and type analysis
+- Hourly sales trend visualization
+- Location-based sales insights
+- Size-wise sales distribution
+
+## 📈 Insights
+- Identified top-selling products based on quantity
+- Analyzed peak sales hours and customer buying patterns
+- Compared revenue performance across locations and product types
+
+## 📷 Dashboard Preview
+<img width="1366" height="768" alt="Coffee Sales Dashboard" src="https://github.com/user-attachments/assets/02d54dda-40b9-4701-b90d-2d8ba4b8bc82" />
